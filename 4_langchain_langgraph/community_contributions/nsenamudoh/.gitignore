@@ -1,6 +1,0 @@
-.env
-trip.json
-trip.md
-output/
-.playwright-mcp/
-__pycache__/
