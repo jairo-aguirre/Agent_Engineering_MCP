@@ -217,3 +217,25 @@ memory.db
 6_mcp/playwright_check.png
 6_mcp/frontend/node_modules/
 6_mcp/frontend/*.tsbuildinfo
+
+# JAG additional ignores
+.DS_Store
+._ files
+.AppleDouble
+.LSOverride
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+*.icloud
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
+.history/
+*.vsix
+.history
+.ionide
