@@ -1,6 +1,6 @@
 ## Master AI Agentic Engineering -  build autonomous AI Agents
 
-### 6 week journey to code and deploy AI Agents with OpenAI Agents SDK, CrewAI, LangGraph, Google ADK, Pydantic AI and MCP
+### Journey to code and deploy AI Agents with OpenAI Agents SDK, CrewAI, LangGraph, Google ADK, Pydantic AI and MCP
 
 ![Autonomous Agent](assets/agentic.jpg)
 
@@ -8,7 +8,7 @@ _If you're looking at this in Cursor, please right click on the filename in the 
 
 I couldn't be more excited to welcome you! This is the start of your 6 week adventure into the powerful, astonishing and often surreal world of Agentic AI.
 
-### This is the refreshed version from Summer 2026
+### This is the refreshed version
 
 This has fully refreshed content with the latest tools, models and techniques. Answers to common questions:  
 [What changed in the upgrade?](https://edwarddonner.com/avatar?q=67)  
@@ -22,15 +22,7 @@ This has fully refreshed content with the latest tools, models and techniques. A
 [Where are the course resources](https://edwarddonner.com/2025/04/21/the-complete-agentic-ai-engineering-course/)   
 [How does this course fit in with your others?](https://edwarddonner.com/curriculum)  
 [Can I take this course with no programming background?](https://edwarddonner.com/avatar?q=2)  
-[What job can I get after taking this course?](https://edwarddonner.com/avatar?q=3)  
-
-### Before you begin
-
-I'm here to help you be most successful! Please do reach out if I can help, either in the platform or by emailing me direct (ed@edwarddonner.com). It's always great to connect with people on LinkedIn to build up the community - you'll find me here:  
-https://www.linkedin.com/in/eddonner/  
-
-And my YouTube channel has many supplemental videos to add to the course; you'll find it here:  
-https://youtube.com/@edward.donner
+[What job can I get after taking this course?](https://edwarddonner.com/avatar?q=3)
 
 ### The not-so-dreaded setup instructions
 
@@ -58,4 +50,4 @@ Be sure to monitor your API costs to ensure you are totally happy with any spend
 
 ### ABOVE ALL ELSE -
 
-Be sure to have fun with the course! You could not have picked a better time to be learning about Agentic AI. I hope you enjoy every single minute! And if you get stuck at any point - [contact me](https://www.linkedin.com/in/eddonner/).
+Be sure to have fun with the course! You could not have picked a better time to be learning about Agentic AI. I hope you enjoy every single minute!
